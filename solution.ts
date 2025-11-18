@@ -60,7 +60,6 @@ const printBookDetails = (myBook: Book) => {
   }, Available: ${myBook.isAvailable ? "Yes" : "No"}`;
 };
 
-
 const getUniqueValues = (
   arr1: (number | string)[],
   arr2: (number | string)[]
@@ -90,7 +89,6 @@ const getUniqueValues = (
 
   return finalArr;
 };
-
 
 type Products = {
   name: string;
